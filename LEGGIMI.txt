@@ -1,0 +1,22 @@
+CARTA ALTA - STATISTICHE (Fabric, Minecraft 26.3)
+
+COMPILARE
+1. Installa Java JDK 25 (per esempio Temurin 25).
+2. Estrai lo zip e apri un terminale nella cartella "carta".
+3. Windows:  .\gradlew build        Mac/Linux:  sh gradlew build
+4. Il mod e' in build/libs/carta-alta-1.0.0.jar (non quello "sources").
+
+INSTALLARE
+Installa Fabric Loader per 26.3, poi metti in .minecraft/mods
+il file qui sopra e Fabric API per 26.3.
+
+USARE
+Apri la macchinetta: il pannello e' in alto a destra.
+Dopo ogni mano, quando si vede la seconda carta, clicca > = oppure <.
+"Annulla ultima" corregge un errore. "Pannello" lo nasconde.
+La stima parte da 20 mani. "Nessuno schema" significa che la stima
+NON e' meglio del caso: non puntare fidandoti di quella.
+Lo storico e' in .minecraft/config/cartaalta.txt (cancellalo per ripartire).
+
+Se il pannello copre l'inventario, abbassa la "Scala GUI".
+Controlla che il server permetta questa mod.

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "cartaalta",
+  "version": "${version}",
+  "name": "Carta Alta - Statistiche",
+  "environment": "client",
+  "entrypoints": { "client": ["it.cartaalta.CartaAltaClient"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
